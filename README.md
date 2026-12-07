@@ -1,22 +1,43 @@
-# Blaser Consulting Software Template
+# Eric Blaser
 
-Reusable starting point for software developed by [Blaser Consulting](https://blaserconsulting.com/). This is a template, not an installable product.
+**AI Readiness & Technology Strategy Consultant | Software Developer | Founder of Blaser Consulting**
 
-## Start a project
-1. Use this template to create a new repository, initially private.
-2. Replace this README with the product name, purpose, features, requirements, install and usage instructions, screenshots, support links, and release information.
-3. Tailor the privacy and security policies to actual implementation and supported versions.
-4. Add source code and meaningful automated tests. Configure a project-specific CI workflow using the optional examples in docs/ci.
-5. Follow [the setup checklist](docs/PROJECT-SETUP.md) before publication.
+I help owner-led businesses make technology work better for them. Based in Auburn, Washington, I bring more than 25 years of experience in technology consulting, website development and practical business software.
 
-## Project documentation
-- [Contributing](CONTRIBUTING.md)
-- [Security](SECURITY.md)
-- [Privacy](PRIVACY.md)
-- [Changelog](CHANGELOG.md)
-- [Release process](docs/RELEASE-CHECKLIST.md)
-- [Maintenance](docs/MAINTENANCE.md)
+Through [Blaser Consulting](https://blaserconsulting.com/), I help small businesses identify where AI can deliver real value, design the right solutions, and integrate technology into everyday operations.
 
-Developed by Eric Blaser, Blaser Consulting, Auburn, Washington. Contact: eblaser@blaserconsulting.com.
+## What I do
 
-Licensed under the [MIT License](LICENSE). Confirm license suitability for each derived project.
+- **AI consulting:** AI readiness assessments, strategy, solution design, implementation, integration and training.
+- **Custom software:** Business applications, workflow automation, APIs, integrations and browser extensions.
+- **Web development:** WordPress, Elementor, e-commerce and custom websites.
+- **Technology operations:** Website hosting, maintenance, security, analytics and optimization.
+
+## Technologies and areas of interest
+
+JavaScript · PHP · MySQL · HTML · CSS · WordPress · Elementor · APIs · Model Context Protocol (MCP) · AI integration · GA4 · GitHub Actions
+
+## Featured open-source project
+
+### [Chrome Password Generator](https://github.com/ejblaser/chrome-password-generator)
+
+A free, lightweight Chrome extension that generates three customizable random passwords directly in the browser.
+
+- Configurable password length and optional special characters.
+- Cryptographically strong local random number generation.
+- No persistent storage of generated passwords.
+- MIT-licensed source code, automated tests, and privacy and security documentation.
+
+[View source](https://github.com/ejblaser/chrome-password-generator) | [Releases](https://github.com/ejblaser/chrome-password-generator/releases)
+
+This is part of a growing collection of practical software utilities developed by Blaser Consulting.
+
+## My approach
+
+I value practical solutions, maintainable code, thoughtful privacy and security practices, clear documentation, and technology that solves real business problems.
+
+## Connect
+
+- **Website:** [blaserconsulting.com](https://blaserconsulting.com/)
+- **Business email:** [eblaser@blaserconsulting.com](mailto:eblaser@blaserconsulting.com)
+- **Location:** Auburn, Washington, USA
