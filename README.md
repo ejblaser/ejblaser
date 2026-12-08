@@ -17,7 +17,7 @@ Through [Blaser Consulting](https://blaserconsulting.com/), I help small busines
 
 JavaScript · PHP · MySQL · HTML · CSS · WordPress · Elementor · APIs · Model Context Protocol (MCP) · AI integration · GA4 · GitHub Actions
 
-## Featured open-source project
+## Featured open-source projects
 
 ### [Chrome Password Generator](https://github.com/ejblaser/chrome-password-generator)
 
@@ -30,7 +30,13 @@ A free, lightweight Chrome extension that generates three customizable random pa
 
 [View source](https://github.com/ejblaser/chrome-password-generator) | [Releases](https://github.com/ejblaser/chrome-password-generator/releases)
 
-This is part of a growing collection of practical software utilities developed by Blaser Consulting.
+### [UTM Campaign Builder](https://github.com/ejblaser/utm-campaign-builder)
+
+A free, local-first browser utility for creating marketing tracking links, including individual and bulk UTM generation, a client footer preset, clipboard copying and CSV export.
+
+[View source](https://github.com/ejblaser/utm-campaign-builder) | [Releases](https://github.com/ejblaser/utm-campaign-builder/releases)
+
+These projects are part of a growing collection of practical software utilities developed by Blaser Consulting.
 
 ## My approach
 
